@@ -1,4 +1,4 @@
-# Ollama Project
+🚀# Ollama Project
 
 A collection of Python examples that generate Dockerfiles with AI language
 models. The project includes one example for a local Ollama model and one for
